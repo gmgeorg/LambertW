@@ -52,11 +52,11 @@ test_that("W_gamma is inverse of H_gamma", {
 })
 
 test_that("W_gamma treats branch correctly", {
-  cat("non-principal branch is less than principal")
+  cat("non-principal branch is less than principal\n")
   expect_lt(W_gamma(-1, gamma = 0.1, branch = -1),
             W_gamma(-1, gamma = 0.1, branch = 0))
   
-  cat("non-principal branch is greater than principal")
+  cat("non-principal branch is greater than principal\n")
   expect_gt(W_gamma(1, gamma = -0.1, branch = -1),
             W_gamma(1, gamma = -0.1, branch = 0))
 })
